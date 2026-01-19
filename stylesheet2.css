@@ -1,0 +1,120 @@
+.box_model{
+    background-color: black;
+    width: 100px;
+    height: 100px;
+    margin: 0;
+    padding: 50px;
+    border: 15px solid green;
+}
+.outline_box{
+    border: 3px solid blue;
+    height: 200px;
+    width: 200px;
+    position: relative;
+}
+@keyframes bounce{
+    from{
+        border-radius: 50px;
+        background-color: red;
+        top: 0;
+    }
+    to{
+        border-radius: 0px;
+        background-color: gray;
+        top: 125px;
+    }
+}
+.bouncing_ball{
+    height: 50px;
+    width: 50px;
+    top:0;
+    right: 75px;
+    position: absolute;
+    border-radius: 50px;
+    background-color: red;
+    animation-name: bounce;
+    animation-duration: 4s;
+    animation-direction: alternate;
+    animation-iteration-count: infinite;
+}
+.bouncing_ball_platform{
+    position: absolute;
+    bottom: 10px;
+    left: 0;       
+    right: 0;       
+    height: 10px;
+    background-color: black;
+}
+@keyframes rotateSquare{
+    from{
+        background-color: red;
+        left: 0px;
+        transform: rotate(0deg);
+    }
+    to{
+        background-color: gray;
+        left: 150px;
+        transform: rotate(360deg);
+    }
+}
+.rotating_square{
+    height: 50px;
+    width: 50px;
+    left: 0px;
+    top: 75px;
+    position: absolute;
+    background-color: red;
+    animation-name: rotateSquare;
+    animation-duration: 4s;
+    animation-direction: alternate;
+    animation-iteration-count: infinite;
+}
+@keyframes spin{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+.rotating_triangle{
+        width: 0;
+        height: 0;
+        position: absolute;    
+        top: 50%;
+        left: 37%;
+        border-left: 25px solid transparent;
+        border-right: 25px solid transparent;
+        border-top: 25px solid red;
+        animation: spin 4s infinite normal;
+}
+@keyframes moveY{
+    from{
+        transform: translateY(0px);
+    }
+    to{
+        transform: translateY(80px);
+    }
+}
+.moving_SVGcircle{
+    animation: moveY 4s infinite alternate;
+}
+@keyframes move{
+    from{
+        top: 0;
+        left: 0;
+    }
+    to{
+        top: 100px;
+        left: 100px;
+    }
+}
+.Multiple_anim{
+    position: absolute;    
+    top: 0;
+    left: 0;
+    height: 50px;
+    width: 50px;
+    background-color: red;
+    animation: move 4s steps(10) infinite alternate;
+}
